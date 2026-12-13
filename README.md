@@ -2,7 +2,16 @@
 
 A web application that solves KenKen (KenDoku) puzzles with three algorithms: **Backtracking**, a **Genetic Algorithm (GA)** and a **Memetic Algorithm (MA)**. The backend is Python (Flask) and the frontend is React (Vite + Tailwind CSS + daisyUI + HeroUI).
 Arabic guide to every file: `GUIDE_AR.md`.
+## 👥 Team Members
 
+| Team Member | University ID |
+| :--- | :---: |
+| زياد محمد محمد الراوي | `212400451` |
+| خالد احمد حمدي | `212400404` |
+| عبدالرحمن محمد احمد ابراهيم نصار | `212400578` |
+| نورهان هاني مصطفي | `212400850` |
+| فاطمة الزهراء سيد أحمد أشرف | `212300315` |
+| ميرام محمد عباس | `212401339` |
 ## Main features
 * The official 6×6 puzzle from the project description, other preset puzzles, random puzzles from 3×3 to 9×9, and a custom-puzzle editor (draw cages, choose + − × ÷, set the target). Puzzles can be saved and loaded as `.json`.
 * Input validation with clear error messages, and a check of whether a puzzle has no, one or several solutions.
