@@ -1,0 +1,6 @@
+flask>=3.0
+# tests and experiments (not needed to run the web app)
+pytest>=7.0
+matplotlib>=3.5
+numpy>=1.21
+pandas>=1.4

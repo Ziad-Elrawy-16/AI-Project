@@ -1,0 +1,814 @@
+{
+  "baseline": {
+    "population_size": 100,
+    "generations": 300,
+    "mutation_rate": 0.25,
+    "crossover_rate": 0.9,
+    "selection": "tournament",
+    "tournament_size": 3,
+    "crossover": "uniform",
+    "mutation": "guided_swap",
+    "survivor": "generational",
+    "elitism": 2,
+    "stagnation_limit": 40
+  },
+  "ma_local_search": {
+    "ls_rate": 0.6,
+    "ls_passes": 3
+  },
+  "seeds_per_config": 15,
+  "quick": false,
+  "experiments": {
+    "A": {
+      "title": "Parent selection",
+      "configs": [
+        {
+          "label": "Tournament (k=3)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "Roulette wheel",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "roulette",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "A"
+    },
+    "B": {
+      "title": "Crossover",
+      "configs": [
+        {
+          "label": "Uniform (row)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "One-point (row)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "one_point",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "B"
+    },
+    "C": {
+      "title": "Mutation operator",
+      "configs": [
+        {
+          "label": "Guided swap",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "Random swap",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "random_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "C"
+    },
+    "D": {
+      "title": "Population size",
+      "configs": [
+        {
+          "label": "50",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 50,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "100",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "200",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 200,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "300",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 300,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "D"
+    },
+    "E": {
+      "title": "Local search (Memetic)",
+      "configs": [
+        {
+          "label": "p_ls = 0 (no LS)",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 0.0,
+            "ls_passes": 3
+          }
+        },
+        {
+          "label": "p_ls = 0.2",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 0.2,
+            "ls_passes": 3
+          }
+        },
+        {
+          "label": "p_ls = 0.6",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 0.6,
+            "ls_passes": 3
+          }
+        },
+        {
+          "label": "p_ls = 1.0",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 1.0,
+            "ls_passes": 3
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "E"
+    },
+    "F": {
+      "title": "Survivor selection",
+      "configs": [
+        {
+          "label": "Generational + elitism",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "(mu + lambda)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "mu_plus_lambda",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "F"
+    },
+    "G": {
+      "title": "Elitism",
+      "configs": [
+        {
+          "label": "0",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 0,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "1",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 1,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "2",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "10",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 10,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "G"
+    },
+    "H": {
+      "title": "Mutation rate",
+      "configs": [
+        {
+          "label": "0.05",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.05,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "0.1",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.1,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "0.25",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "0.5",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.5,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "H"
+    },
+    "I": {
+      "title": "Crossover rate",
+      "configs": [
+        {
+          "label": "0.6",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.6,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "0.8",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.8,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "0.9",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "1.0",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 1.0,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        }
+      ],
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "id": "I"
+    },
+    "J": {
+      "title": "Algorithm comparison (web-app default settings)",
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 3x3",
+        "Generated 4x4 (easy)",
+        "Generated 4x4 (b)",
+        "Generated 5x5",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "configs": [
+        {
+          "label": "Backtracking",
+          "algo": "BT",
+          "kwargs": {
+            "use_mrv": true
+          }
+        },
+        {
+          "label": "GA (300 x 1500)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 300,
+            "generations": 1500
+          }
+        },
+        {
+          "label": "MA (60 x 300)",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 60,
+            "generations": 300
+          }
+        }
+      ],
+      "id": "J"
+    },
+    "J2": {
+      "title": "GA vs MA with the same settings (local search is the only difference)",
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "configs": [
+        {
+          "label": "GA",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40
+          }
+        },
+        {
+          "label": "MA",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 300,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 0.6,
+            "ls_passes": 3
+          }
+        }
+      ],
+      "id": "J2"
+    },
+    "J3": {
+      "title": "GA vs MA with an equal time budget (3 s per run)",
+      "puzzles": [
+        "PDF example 6x6",
+        "Generated 6x6",
+        "Generated 6x6 (b)",
+        "Generated 7x7"
+      ],
+      "configs": [
+        {
+          "label": "GA",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 10000000,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "time_limit": 3.0
+          }
+        },
+        {
+          "label": "MA",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 100,
+            "generations": 10000000,
+            "mutation_rate": 0.25,
+            "crossover_rate": 0.9,
+            "selection": "tournament",
+            "tournament_size": 3,
+            "crossover": "uniform",
+            "mutation": "guided_swap",
+            "survivor": "generational",
+            "elitism": 2,
+            "stagnation_limit": 40,
+            "ls_rate": 0.6,
+            "ls_passes": 3,
+            "time_limit": 3.0
+          }
+        }
+      ],
+      "id": "J3"
+    },
+    "K": {
+      "title": "Puzzle size",
+      "puzzles": [
+        "PDF example 6x6",
+        "GEN:4:501",
+        "GEN:4:502",
+        "GEN:4:503",
+        "GEN:5:501",
+        "GEN:5:502",
+        "GEN:5:503",
+        "GEN:6:501",
+        "GEN:6:502",
+        "GEN:6:503",
+        "GEN:7:501",
+        "GEN:7:502",
+        "GEN:7:503",
+        "GEN:8:501",
+        "GEN:8:502",
+        "GEN:8:503",
+        "GEN:9:501",
+        "GEN:9:502",
+        "GEN:9:503"
+      ],
+      "configs": [
+        {
+          "label": "Backtracking",
+          "algo": "BT",
+          "kwargs": {
+            "use_mrv": true
+          }
+        },
+        {
+          "label": "MA (60 x 300)",
+          "algo": "MA",
+          "kwargs": {
+            "population_size": 60,
+            "generations": 300
+          }
+        },
+        {
+          "label": "GA (300 x 1500, 30 s cap)",
+          "algo": "GA",
+          "kwargs": {
+            "population_size": 300,
+            "generations": 1500,
+            "time_limit": 30.0
+          }
+        }
+      ],
+      "seeds_override": {
+        "GA": 5,
+        "MA": 5,
+        "BT": 1
+      },
+      "id": "K"
+    }
+  },
+  "last_command": "python experiments/run_experiments.py --jobs 2",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v1607-x86_64-with-glibc2.39",
+  "cpu_count": 2,
+  "finished": "2026-12-13 19:08:35",
+  "wall_time_s": 1156
+}
