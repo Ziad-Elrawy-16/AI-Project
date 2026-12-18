@@ -34,7 +34,7 @@ DEFAULT_SIZE = {"genetic": (300, 1500), "memetic": (60, 300)}     # (population,
 ANALYZE_NODE_CAP = 300000
 
 
-# ============================================================================ errors and CORS
+# errors and CORS
 def error_response(message, code=400):
     return jsonify({"error": message}), code
 
@@ -75,7 +75,7 @@ def options(anything):
     return ("", 204)
 
 
-# ============================================================================ reading the input
+# reading the input
 def read_body():
     """The JSON body of the request (an empty body counts as {})."""
     if not request.data:
@@ -185,7 +185,7 @@ def make_solver(algorithm, puzzle, params, callback=None, stop_event=None, delay
     raise ValueError(f"Unknown algorithm {algorithm!r}")
 
 
-# ============================================================================ sending the result
+# sending the result
 def downsample_history(history, limit=400):
     """Long runs: keep at most `limit` evenly spaced generations (always the first and the
     last).  history["generation"] keeps the REAL generation numbers for the chart."""
@@ -292,7 +292,7 @@ def start_solving(body, jobs):
     return stream_jobs(puzzle, jobs, animate, delay)
 
 
-# ============================================================================ routes
+# routes
 @app.get("/")
 def home():
     return ("KenKen API is running.\n\n"

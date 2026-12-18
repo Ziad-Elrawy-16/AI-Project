@@ -113,7 +113,7 @@ class GeneticSolver:
         self.current_generation = 0
         self.solved_generation = None
 
-    # ================================================================ 0. initial population
+    # 0. initial population
     def build_allowed_digits(self):
         """allowed[(r, c)] = digits that the cell's cage alone allows (rows/columns ignored).
         Example: in a two-cell "3/" cage of a 6x6 only 1, 2, 3, 6 can appear.
@@ -145,7 +145,7 @@ class GeneticSolver:
         grid = [self.random_row(r) for r in range(self.N)]
         return self.evaluate(Individual(grid))
 
-    # ================================================================ cost
+    # cost
     def evaluate(self, individual):
         """Compute the cost and remember the best individual ever seen."""
         individual.cost, individual.violations = self.puzzle.cost(individual.grid)
@@ -156,7 +156,7 @@ class GeneticSolver:
                 self.solved_generation = self.current_generation
         return individual
 
-    # ================================================================ 1. parent selection
+    # 1. parent selection
     def tournament(self, population):
         """Pick tournament_size individuals at random; the one with the lowest cost wins."""
         contestants = self.rng.sample(population, self.tournament_size)
@@ -186,7 +186,7 @@ class GeneticSolver:
             return self.tournament(population)
         return self.roulette_wheel(population, cumulative)
 
-    # ================================================================ 2. crossover
+    # 2. crossover
     def crossover(self, parent1, parent2):
         """Child grid made of whole rows of the two parents (so every row stays a permutation)."""
         if self.rng.random() >= self.crossover_rate:              # no crossover: copy parent 1
@@ -207,7 +207,7 @@ class GeneticSolver:
                     child.append(parent2.grid[r][:])
         return child
 
-    # ================================================================ 3. mutation
+    # 3. mutation
     def mutate(self, grid):
         """For every row, with probability mutation_rate, swap two cells of one row.
         random_swap: the first cell is any cell of that row.
@@ -241,7 +241,7 @@ class GeneticSolver:
                     cells.add((r, c))
         return sorted(cells)
 
-    # ================================================================ hooks for the MA
+    # hooks for the MA
     def improve(self, individual):
         """The GA does nothing here; the Memetic Algorithm runs local search."""
         return individual
@@ -249,7 +249,7 @@ class GeneticSolver:
     def extra_metrics(self):
         return {}
 
-    # ================================================================ helpers
+    # helpers
     def record(self, history, population, generation, start):
         """Store the numbers of one generation (used for the convergence plots)."""
         costs = [ind.cost for ind in population]
@@ -266,7 +266,7 @@ class GeneticSolver:
         if self.callback is not None:
             self.callback([row[:] for row in individual.grid], text)
 
-    # ================================================================ main loop
+    # main loop
     def run(self):
         start = time.perf_counter()
         P = self.population_size

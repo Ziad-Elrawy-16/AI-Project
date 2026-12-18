@@ -40,7 +40,7 @@ def strict_int(value, what="value"):
     raise ValueError(f"{what} must be an integer (got {value!r}).")
 
 
-# ============================================================================ Cage
+# Cage
 class Cage:
     def __init__(self, cells, op, target):
         self.cells = cells          # list of (row, col)
@@ -135,7 +135,7 @@ def is_connected(cells):
     return len(seen) == len(cell_set)
 
 
-# ============================================================================ Puzzle
+# Puzzle
 class KenKenPuzzle:
     def __init__(self, N, cages, name=""):
         self.N = N
@@ -342,7 +342,7 @@ class KenKenPuzzle:
         return KenKenPuzzle(N, cages, name)
 
 
-# ============================================================================ result
+# result
 class SolveResult:
     """What every solver returns."""
 
@@ -356,7 +356,7 @@ class SolveResult:
         self.history = history or {}    # cost per generation (GA / MA)
 
 
-# ============================================================================ generator
+# generator
 def random_latin_square(N, rng):
     """A random N x N grid where every row and column holds 1..N once."""
     base = [[(r + c) % N + 1 for c in range(N)] for r in range(N)]
